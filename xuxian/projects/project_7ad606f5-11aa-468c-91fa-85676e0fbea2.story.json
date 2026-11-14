@@ -1,0 +1,666 @@
+{
+  "format": "xuxian.story",
+  "version": 4,
+  "id": "project_7ad606f5-11aa-468c-91fa-85676e0fbea2",
+  "title": "Index",
+  "createdAt": "2026-11-12T07:40:10.562Z",
+  "updatedAt": "2026-11-14T07:29:21.095Z",
+  "routes": [
+    {
+      "id": "route_fc4aa67a-2c1e-4f62-b29e-ddd4c41ccc54",
+      "name": "共通路线",
+      "color": "#b39b7d"
+    },
+    {
+      "id": "route_5cd0ce2f-e9ae-4239-8af0-75201af7feab",
+      "name": "射击游戏路线",
+      "color": "#79929d"
+    },
+    {
+      "id": "route_eae35360-1b8c-443e-8d57-307986a0d17b",
+      "name": "恋爱游戏路线",
+      "color": "#9b8da8"
+    },
+    {
+      "id": "route_1a9aa044-b12d-41f1-89f2-bb6c74aea040",
+      "name": "推理游戏路线",
+      "color": "#809b8e"
+    }
+  ],
+  "characters": [
+    {
+      "id": "char_838aacc1-eb79-4243-98d8-e0abf971dd2a",
+      "name": "月岛 彼方",
+      "color": "#79929d",
+      "notes": "",
+      "expressions": [
+        "平静",
+        "微笑",
+        "疑惑",
+        "惊讶",
+        "严肃"
+      ],
+      "actions": []
+    },
+    {
+      "id": "char_2a5a738e-0e6c-4a5c-8b4f-f72757967741",
+      "name": "原田 恒一",
+      "color": "#9b8da8",
+      "notes": "",
+      "expressions": [
+        "平静",
+        "微笑",
+        "疑惑",
+        "惊讶",
+        "严肃"
+      ],
+      "actions": []
+    },
+    {
+      "id": "char_fcdf5e1c-3b67-4ec2-8eaf-50a28c74dfe0",
+      "name": "桜庭 深冬",
+      "color": "#809b8e",
+      "notes": "",
+      "expressions": [
+        "平静",
+        "微笑",
+        "疑惑",
+        "惊讶",
+        "严肃"
+      ],
+      "actions": []
+    },
+    {
+      "id": "char_17684fa5-9210-42c3-9633-81be27690dda",
+      "name": "霧崎 沙耶",
+      "color": "#b39b7d",
+      "notes": "",
+      "expressions": [
+        "平静",
+        "微笑",
+        "疑惑",
+        "惊讶",
+        "严肃"
+      ],
+      "actions": []
+    },
+    {
+      "id": "char_a4c99304-2a59-427d-9829-28df427904e7",
+      "name": "水無月 青",
+      "color": "#7f99a8",
+      "notes": "",
+      "expressions": [
+        "平静",
+        "微笑",
+        "疑惑",
+        "惊讶",
+        "严肃"
+      ],
+      "actions": []
+    },
+    {
+      "id": "char_883bf11c-2088-47f0-9220-45b0e1f9c95b",
+      "name": "御影 詩乃",
+      "color": "#9b8da8",
+      "notes": "",
+      "expressions": [
+        "平静",
+        "微笑",
+        "疑惑",
+        "惊讶",
+        "严肃"
+      ],
+      "actions": []
+    },
+    {
+      "id": "char_3db0b4e7-37be-42f5-8415-0f8596c42fab",
+      "name": "神崎直人",
+      "color": "#969d7d",
+      "notes": "",
+      "expressions": [
+        "平静",
+        "微笑",
+        "疑惑",
+        "惊讶",
+        "严肃"
+      ],
+      "actions": []
+    },
+    {
+      "id": "char_fa586de6-57e3-4f7e-9a65-e0e57683bd6e",
+      "name": "相沢 一郎",
+      "color": "#909598",
+      "notes": "",
+      "expressions": [
+        "平静",
+        "微笑",
+        "疑惑",
+        "惊讶",
+        "严肃"
+      ],
+      "actions": []
+    },
+    {
+      "id": "char_939cfcef-76c3-4ee7-b0c0-289e82fb9395",
+      "name": "森下 章吾",
+      "color": "#79929d",
+      "notes": "",
+      "expressions": [
+        "平静",
+        "微笑",
+        "疑惑",
+        "惊讶",
+        "严肃"
+      ],
+      "actions": []
+    },
+    {
+      "id": "char_da9b5c0d-0f69-4963-836e-25ff5a3819cd",
+      "name": "另一个原田 恒一",
+      "color": "#9b8da8",
+      "notes": "",
+      "expressions": [
+        "平静",
+        "微笑",
+        "疑惑",
+        "惊讶",
+        "严肃"
+      ],
+      "actions": []
+    }
+  ],
+  "locations": [
+    {
+      "id": "location_f42711de-64c3-4bf5-8b93-299dbf83bf55",
+      "name": "地下室",
+      "background": "",
+      "bgm": "",
+      "ambience": "",
+      "notes": "",
+      "properties": []
+    },
+    {
+      "id": "location_4cfd399a-6485-487b-a0e2-3be06f76ebcb",
+      "name": "家里",
+      "background": "",
+      "bgm": "",
+      "ambience": "",
+      "notes": "",
+      "properties": []
+    }
+  ],
+  "flags": [],
+  "chapters": [
+    {
+      "id": "chapter_e04727aa-0955-4d17-af3a-bb2dfd7bc05d",
+      "routeId": "route_eae35360-1b8c-443e-8d57-307986a0d17b",
+      "title": "心跳不止√的恋爱喜剧",
+      "summary": "",
+      "y": 292,
+      "ending": "continue",
+      "unlock": {
+        "mode": "all",
+        "rules": [
+          {
+            "id": "rule_fd9bf71b-ed9d-4952-aa1a-af4c2926e51d",
+            "type": "chapter",
+            "targetId": "chapter_f674b274-dc6b-4f1a-8403-4a3ea05d0a67",
+            "expected": true
+          }
+        ]
+      },
+      "stages": [
+        {
+          "id": "stage_2c0356f0-d728-4553-9a7c-23fd17cf348d",
+          "title": "阶段 01",
+          "notes": "",
+          "kind": "story",
+          "rows": [],
+          "objects": []
+        }
+      ]
+    },
+    {
+      "id": "chapter_c140690d-4870-473f-9dce-18e50a9f8766",
+      "routeId": "route_5cd0ce2f-e9ae-4239-8af0-75201af7feab",
+      "title": "地下室",
+      "summary": "",
+      "y": 292,
+      "ending": "continue",
+      "unlock": {
+        "mode": "all",
+        "rules": [
+          {
+            "id": "rule_39d3ce91-49b1-4a43-a8a8-200ad5069ecc",
+            "type": "chapter",
+            "targetId": "chapter_f674b274-dc6b-4f1a-8403-4a3ea05d0a67",
+            "expected": true
+          }
+        ]
+      },
+      "stages": [
+        {
+          "id": "stage_3a880a45-71c5-4690-83c1-631ccb73ab8a",
+          "title": "阶段 01",
+          "notes": "",
+          "kind": "story",
+          "rows": [],
+          "objects": []
+        }
+      ]
+    },
+    {
+      "id": "chapter_9dad4c9c-5906-4414-bf73-dcd84b13af5f",
+      "routeId": "route_1a9aa044-b12d-41f1-89f2-bb6c74aea040",
+      "title": "常世",
+      "summary": "",
+      "y": 292,
+      "ending": "continue",
+      "unlock": {
+        "mode": "all",
+        "rules": [
+          {
+            "id": "rule_d543fe69-7dcb-474b-9438-5a891cb15d8b",
+            "type": "chapter",
+            "targetId": "chapter_f674b274-dc6b-4f1a-8403-4a3ea05d0a67",
+            "expected": true
+          }
+        ]
+      },
+      "stages": [
+        {
+          "id": "stage_95e790c4-d745-4b06-8e7e-e465189b0a19",
+          "title": "阶段 01",
+          "notes": "",
+          "kind": "story",
+          "rows": [],
+          "objects": []
+        }
+      ]
+    },
+    {
+      "id": "chapter_f674b274-dc6b-4f1a-8403-4a3ea05d0a67",
+      "routeId": "route_fc4aa67a-2c1e-4f62-b29e-ddd4c41ccc54",
+      "title": "序章:缺席的第一因",
+      "summary": "",
+      "y": 112,
+      "ending": "continue",
+      "unlock": {
+        "mode": "all",
+        "rules": []
+      },
+      "stages": [
+        {
+          "id": "stage_263e8e9a-bdd6-41c7-8d1c-43f29997f6d9",
+          "title": "开端",
+          "notes": "",
+          "kind": "story",
+          "rows": [
+            {
+              "id": "group_f1905472-553e-4357-a67d-87bbca9c269b",
+              "type": "group",
+              "title": "地下室",
+              "locationId": "location_f42711de-64c3-4bf5-8b93-299dbf83bf55",
+              "notes": "中央空地",
+              "overrides": {},
+              "rows": [
+                {
+                  "id": "line_4973afbf-538d-4b55-9e78-f6c889910966",
+                  "type": "effect",
+                  "speakerId": "",
+                  "text": "画面从一片漆黑渐渐睁开眼睛。",
+                  "expression": "",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_1f3c961d-76b6-4c74-837a-c29860006e19",
+                  "type": "dialogue",
+                  "speakerId": "char_838aacc1-eb79-4243-98d8-e0abf971dd2a",
+                  "text": "太好了，你终于醒了！",
+                  "expression": "微笑",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_99dbaff4-0b21-4286-a3ec-a9a5784ef884",
+                  "type": "dialogue",
+                  "speakerId": "char_838aacc1-eb79-4243-98d8-e0abf971dd2a",
+                  "text": "……你还记得我吗？",
+                  "expression": "微笑",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_3e9bf8c3-5774-41f1-9e93-dfc70e50e5c2",
+                  "type": "effect",
+                  "speakerId": "",
+                  "text": "画面闪烁，暗沉再恢复。",
+                  "expression": "",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_042f4477-461f-458b-bdbf-86db06da03cd",
+                  "type": "dialogue",
+                  "speakerId": "char_2a5a738e-0e6c-4a5c-8b4f-f72757967741",
+                  "text": "……我这是在哪儿？你是……我们是不是在哪里见过？",
+                  "expression": "正常",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_7b2b06e9-e744-4819-b465-bfc2d626c746",
+                  "type": "dialogue",
+                  "speakerId": "char_838aacc1-eb79-4243-98d8-e0abf971dd2a",
+                  "text": "什么叫在哪里见过？我是你女朋友彼方啊！",
+                  "expression": "生气",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_442913ec-3861-4dcb-83ed-47037829a7c4",
+                  "type": "dialogue",
+                  "speakerId": "char_2a5a738e-0e6c-4a5c-8b4f-f72757967741",
+                  "text": "诶？女朋友？你是说……我们两个？",
+                  "expression": "惊讶",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_e331a8b7-3a4e-4b42-b27f-cc5e02cedb22",
+                  "type": "dialogue",
+                  "speakerId": "char_838aacc1-eb79-4243-98d8-e0abf971dd2a",
+                  "text": "当然啦！不过这里很危险，我们先离开，好不好？",
+                  "expression": "害怕",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_0a1efdaf-075d-4458-b7e5-0d706cccf883",
+                  "type": "dialogue",
+                  "speakerId": "char_2a5a738e-0e6c-4a5c-8b4f-f72757967741",
+                  "text": "等、等等。我连发生了什么都不知道……你至少先解释一下吧？",
+                  "expression": "惊讶",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_6e0fcc93-b323-41f8-8e7d-ccdcfe0eb2bf",
+                  "type": "effect",
+                  "speakerId": "",
+                  "text": "此时，旁边跑来一个和男主角原田一模一样的人大喊——",
+                  "expression": "",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_4e00ebf3-0380-42bd-a5c3-ee728dd734bb",
+                  "type": "dialogue",
+                  "speakerId": "char_da9b5c0d-0f69-4963-836e-25ff5a3819cd",
+                  "text": "不要，别相信她！",
+                  "expression": "惊讶",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_847c3fd0-bbf0-4631-a66f-505885a11a1e",
+                  "type": "dialogue",
+                  "speakerId": "char_2a5a738e-0e6c-4a5c-8b4f-f72757967741",
+                  "text": "你是，我？",
+                  "expression": "惊讶",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_166b4c3d-0932-4c4f-9ef3-c8f3779b4edf",
+                  "type": "dialogue",
+                  "speakerId": "char_838aacc1-eb79-4243-98d8-e0abf971dd2a",
+                  "text": "……真碍事。",
+                  "expression": "厌烦",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_5708963f-c255-435b-81f3-147af9f1f069",
+                  "type": "effect",
+                  "speakerId": "",
+                  "text": "月岛掏出步枪，几发子弹把另一个男主扫射死了。",
+                  "expression": "",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_34733ff5-0cdc-41ec-a55c-c71dc6f76667",
+                  "type": "dialogue",
+                  "speakerId": "char_2a5a738e-0e6c-4a5c-8b4f-f72757967741",
+                  "text": "........",
+                  "expression": "害怕",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_1d910df7-374f-4c0b-a8dd-724fd1f6b63f",
+                  "type": "dialogue",
+                  "speakerId": "char_838aacc1-eb79-4243-98d8-e0abf971dd2a",
+                  "text": "……",
+                  "expression": "厌烦",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_6ac4149b-2772-4fcb-9260-f8e828a0b313",
+                  "type": "effect",
+                  "speakerId": "",
+                  "text": "两个人看着另一个原田的尸体，沉默了一会—",
+                  "expression": "",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_a98311a5-c8e6-4066-9259-6948fbcaf3a4",
+                  "type": "effect",
+                  "speakerId": "",
+                  "text": "男主后退一步",
+                  "expression": "",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_b1fd0c3c-36b9-41df-81eb-291c8cfc15ba",
+                  "type": "dialogue",
+                  "speakerId": "char_838aacc1-eb79-4243-98d8-e0abf971dd2a",
+                  "text": "...所以说，.......相信我好吗？宝贝？",
+                  "expression": "开心",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_458a57b4-11ae-4f5f-994d-96d14ae9c313",
+                  "type": "dialogue",
+                  "speakerId": "char_838aacc1-eb79-4243-98d8-e0abf971dd2a",
+                  "text": "我来帮你忘记这些，我们重新开始",
+                  "expression": "开心",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_7fa73085-1ae3-4ccd-a3ce-b10f7f38fa45",
+                  "type": "branch",
+                  "speakerId": "",
+                  "text": "你.....会相信我的吧？",
+                  "expression": "",
+                  "action": "",
+                  "options": [
+                    {
+                      "id": "opt_9f6fa696-3aab-478f-9e35-6491f91b685d",
+                      "text": "我相信你",
+                      "mode": "jump",
+                      "chapterId": "chapter_f674b274-dc6b-4f1a-8403-4a3ea05d0a67",
+                      "stageId": "stage_8f20a46a-219d-496f-8aa7-dee3a3ac09b8",
+                      "rows": [
+                        {
+                          "id": "line_278dfaef-9eb2-4622-80d6-09a21ccb9c1c",
+                          "type": "dialogue",
+                          "speakerId": "char_838aacc1-eb79-4243-98d8-e0abf971dd2a",
+                          "text": "最爱你了——",
+                          "expression": "",
+                          "action": "",
+                          "options": []
+                        },
+                        {
+                          "id": "line_4a8c33df-fe23-46f1-8032-6f7d49c6ce8e",
+                          "type": "dialogue",
+                          "speakerId": "",
+                          "text": "画面逐渐模糊，出现游戏标题——index",
+                          "expression": "",
+                          "action": "",
+                          "options": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "opt_7e7e71b6-391a-4076-8ca3-22269f890b49",
+                      "text": "我不相信",
+                      "mode": "continue",
+                      "chapterId": "",
+                      "stageId": "",
+                      "rows": [
+                        {
+                          "id": "line_b677d04d-15ce-4c5d-9ea0-289d7f843291",
+                          "type": "dialogue",
+                          "speakerId": "",
+                          "text": "选择后，月岛把这个选项拿下来抛掉。",
+                          "expression": "",
+                          "action": "",
+                          "options": []
+                        },
+                        {
+                          "id": "line_424ab48a-47fa-4119-90f0-8ecae13fdfed",
+                          "type": "dialogue",
+                          "speakerId": "char_838aacc1-eb79-4243-98d8-e0abf971dd2a",
+                          "text": "换一个，重新选。",
+                          "expression": "冷脸",
+                          "action": "",
+                          "options": []
+                        },
+                        {
+                          "id": "line_686b8a69-3c94-45ba-8111-e087fbd64fc7",
+                          "type": "dialogue",
+                          "speakerId": "char_2a5a738e-0e6c-4a5c-8b4f-f72757967741",
+                          "text": "诶？哦好...",
+                          "expression": "吃惊",
+                          "action": "",
+                          "options": []
+                        },
+                        {
+                          "id": "line_49cc9e96-4851-41f2-ac55-9f1779816b64",
+                          "type": "effect",
+                          "speakerId": "",
+                          "text": "接下来这里回到选项，但是只有一个选项可以选择",
+                          "expression": "",
+                          "action": "",
+                          "options": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "objects": []
+        },
+        {
+          "id": "stage_8f20a46a-219d-496f-8aa7-dee3a3ac09b8",
+          "title": "醒来",
+          "notes": "",
+          "kind": "story",
+          "rows": [
+            {
+              "id": "group_d2c6e3a3-3fb8-4332-8346-3d76274030e2",
+              "type": "group",
+              "title": "家里",
+              "locationId": "location_4cfd399a-6485-487b-a0e2-3be06f76ebcb",
+              "notes": "",
+              "overrides": {},
+              "rows": [
+                {
+                  "id": "line_7e1b205f-9230-4038-ad9d-687df8b0e8ba",
+                  "type": "effect",
+                  "speakerId": "",
+                  "text": "章节开始，家里屋内场景的床上，主角在躺在床上睡觉——突然醒来。起身坐起来坐在床上。",
+                  "expression": "",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_dc508d7d-b8b4-428b-9414-00bdb0f7b907",
+                  "type": "dialogue",
+                  "speakerId": "char_2a5a738e-0e6c-4a5c-8b4f-f72757967741",
+                  "text": "唔，最近老是做这个噩梦？我感觉腰酸背痛的。",
+                  "expression": "",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_680b886b-cab7-40bf-b320-fcdc0915cb46",
+                  "type": "dialogue",
+                  "speakerId": "char_2a5a738e-0e6c-4a5c-8b4f-f72757967741",
+                  "text": "难道是一个人还不习惯独居生活吗？",
+                  "expression": "",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_d37d8bda-c5ce-423d-b451-8aa13c571476",
+                  "type": "dialogue",
+                  "speakerId": "char_2a5a738e-0e6c-4a5c-8b4f-f72757967741",
+                  "text": "嗯？那个是什么？",
+                  "expression": "",
+                  "action": "",
+                  "options": []
+                },
+                {
+                  "id": "line_0ec60d34-b93f-4539-8abb-7f9970a97ef6",
+                  "type": "effect",
+                  "speakerId": "",
+                  "text": "镜头转向桌面上的信封。停顿一会，镜头转回男主。男主起身，站起来。自由行动开始",
+                  "expression": "",
+                  "action": "",
+                  "options": []
+                }
+              ]
+            }
+          ],
+          "objects": []
+        },
+        {
+          "id": "stage_5c30c994-1a79-4a1f-9596-886fab0cd938",
+          "title": "共通线_自由活动01",
+          "notes": "",
+          "kind": "investigation",
+          "rows": [],
+          "objects": [
+            {
+              "id": "object_6eca0dda-c62c-4f73-8609-cbcdfd896225",
+              "name": "信封",
+              "notes": "位置：家里桌上",
+              "rows": [
+                {
+                  "id": "line_ed10825a-33d4-4458-97d4-21eabb912fc4",
+                  "type": "dialogue",
+                  "speakerId": "char_2a5a738e-0e6c-4a5c-8b4f-f72757967741",
+                  "text": "这个是...",
+                  "expression": "",
+                  "action": "",
+                  "options": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
