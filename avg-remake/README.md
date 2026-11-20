@@ -4,4 +4,6 @@
 
 初次同步取自 [AVG-Remake main 的 dcf93ec 提交](https://github.com/piayboy894/AVG-Remake/commit/dcf93ec8d6a00fdda898755aaef37c058ee0b28a)。日常在游戏工作区编辑和导出，新增或改动源文件时同步到这里。重建命令和运行资源仍在游戏仓库。
 
+原田家家具更新到 [4.0.521 的制作源提交](https://github.com/piayboy894/AVG-Remake/commit/f0b5d0e3b44b5e3ea38214a245b18cf616df8d6b)。
+
 贝雷帽的 [CC0 许可和来源](blender/art_source/female_characters/heroine2/source/cc0_beret/)随文件保留。游戏只从该原件取网格，原始颜色贴图未随游戏源文件收录。
