@@ -6,4 +6,6 @@
 
 原田家家具更新到 [4.0.521 的制作源提交](https://github.com/piayboy894/AVG-Remake/commit/f0b5d0e3b44b5e3ea38214a245b18cf616df8d6b)。
 
+环席议事厅的 Blender 制作源已更新到 [4.0.522 的场景文字版本](https://github.com/piayboy894/AVG-Remake/commit/e91ac0741eb9e121c2d80b47f238a8323625481d)，内嵌的仪表图集沿用游戏中的 Maku Gothic 字样。
+
 贝雷帽的 [CC0 许可和来源](blender/art_source/female_characters/heroine2/source/cc0_beret/)随文件保留。游戏只从该原件取网格，原始颜色贴图未随游戏源文件收录。
