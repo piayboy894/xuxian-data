@@ -4,7 +4,7 @@
 
 初次同步取自 [AVG-Remake main 的 dcf93ec 提交](https://github.com/piayboy894/AVG-Remake/commit/dcf93ec8d6a00fdda898755aaef37c058ee0b28a)。日常在游戏工作区编辑和导出，新增或改动源文件时同步到这里。重建命令和运行资源仍在游戏仓库。
 
-原田家家具更新到 [4.0.521 的制作源提交](https://github.com/piayboy894/AVG-Remake/commit/f0b5d0e3b44b5e3ea38214a245b18cf616df8d6b)。
+原田家的整屋组合、单件家具和定制木作三视图已同步到 [4.0.527 的室内重做](https://github.com/piayboy894/AVG-Remake/commit/c4deb0e0f121e2fe9d6f83b16dcdbdc69887c3e2)。Blender 中打开 Room layout 可查看全屋，编辑单件时切换到对应的场景。游戏仓库保存免费模型来源、制作脚本和导出说明。
 
 环席议事厅的 Blender 制作源已更新到 [4.0.522 的场景文字版本](https://github.com/piayboy894/AVG-Remake/commit/e91ac0741eb9e121c2d80b47f238a8323625481d)，内嵌的仪表图集沿用游戏中的 Maku Gothic 字样。
 
