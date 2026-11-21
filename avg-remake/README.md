@@ -9,3 +9,5 @@
 环席议事厅的 Blender 制作源已更新到 [4.0.522 的场景文字版本](https://github.com/piayboy894/AVG-Remake/commit/e91ac0741eb9e121c2d80b47f238a8323625481d)，内嵌的仪表图集沿用游戏中的 Maku Gothic 字样。
 
 贝雷帽的 [CC0 许可和来源](blender/art_source/female_characters/heroine2/source/cc0_beret/)随文件保留。游戏只从该原件取网格，原始颜色贴图未随游戏源文件收录。
+
+四款现代住宅的庭院枫已同步至 [4.0.526 的树冠修订](https://github.com/piayboy894/AVG-Remake/commit/0812868d625df4ded16d2054721b1ef6bcc1cd9e)，制作文件内含灰阶枝叶图集。
