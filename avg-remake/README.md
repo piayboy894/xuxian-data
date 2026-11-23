@@ -10,4 +10,4 @@
 
 贝雷帽的 [CC0 许可和来源](blender/art_source/female_characters/heroine2/source/cc0_beret/)随文件保留。游戏只从该原件取网格，原始颜色贴图未随游戏源文件收录。
 
-四款现代住宅的庭院枫已同步至 [4.0.526 的树冠修订](https://github.com/piayboy894/AVG-Remake/commit/0812868d625df4ded16d2054721b1ef6bcc1cd9e)，制作文件内含灰阶枝叶图集。
+四款现代住宅已同步至 [4.0.529 的住宅窗景与山墙收口](https://github.com/piayboy894/AVG-Remake/commit/76de1423b201f7c62318e8ece9d1f20481a70f36)。文件内保留庭院枫的灰阶枝叶图集，窗内陈设位于各自的 Interior 物件组。
