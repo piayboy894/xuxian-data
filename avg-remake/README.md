@@ -1,6 +1,6 @@
 # AVG-Remake Blender 制作源
 
-[AVG-Remake](https://github.com/piayboy894/AVG-Remake) 的八份原生 Blender 文件保存在 [blender](blender/) 下。目录沿用游戏仓库的相对路径。
+[AVG-Remake](https://github.com/piayboy894/AVG-Remake) 的原生 Blender 文件保存在 [blender](blender/) 下。目录沿用游戏仓库的相对路径。
 
 初次同步取自 [AVG-Remake main 的 dcf93ec 提交](https://github.com/piayboy894/AVG-Remake/commit/dcf93ec8d6a00fdda898755aaef37c058ee0b28a)。日常在游戏工作区编辑和导出，新增或改动源文件时同步到这里。重建命令和运行资源仍在游戏仓库。
 
@@ -11,3 +11,5 @@
 贝雷帽的 [CC0 许可和来源](blender/art_source/female_characters/heroine2/source/cc0_beret/)随文件保留。游戏只从该原件取网格，原始颜色贴图未随游戏源文件收录。
 
 四款现代住宅已同步至 [4.0.529 的住宅窗景与山墙收口](https://github.com/piayboy894/AVG-Remake/commit/76de1423b201f7c62318e8ece9d1f20481a70f36)。文件内保留庭院枫的灰阶枝叶图集，窗内陈设位于各自的 Interior 物件组。
+
+咖啡店地下囚禁室的[设施与家具制作源](blender/art_source/cafe_cellar/detention/Detention_Fittings.blend)对应 [AVG-Remake 4.0.549](https://github.com/piayboy894/AVG-Remake/commit/48909c261d4070217ac33cbecdb67c7b9e0ce531)。床铺、卫生设施、钢门、笼灯、通风与检修件按集合分别编辑。
