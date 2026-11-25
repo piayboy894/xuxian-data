@@ -12,4 +12,4 @@
 
 四款现代住宅已同步至 [4.0.529 的住宅窗景与山墙收口](https://github.com/piayboy894/AVG-Remake/commit/76de1423b201f7c62318e8ece9d1f20481a70f36)。文件内保留庭院枫的灰阶枝叶图集，窗内陈设位于各自的 Interior 物件组。
 
-咖啡店地下囚禁室的[设施与家具制作源](blender/art_source/cafe_cellar/detention/Detention_Fittings.blend)对应 [AVG-Remake 4.0.550](https://github.com/piayboy894/AVG-Remake/commit/d202ec42ba928fd47f38b597a4bd5b7e9595ec6c)。可分别编辑弧顶门组、两侧格栅、床尾毛毯、洁具、灯具和检修设施。
+咖啡店地下囚禁室的[设施与家具制作源](blender/art_source/cafe_cellar/detention/Detention_Fittings.blend)及[钢板门装配源](blender/art_source/cafe_cellar/steel_service_door.blend)对应 [AVG-Remake 4.0.552](https://github.com/piayboy894/AVG-Remake/commit/3981558ac5563908a486bdb2d48773e0c67e2d7e)。钢板门源内包含固定与活动部件、正背面灰阶墨线和钢板、混凝土材质。
