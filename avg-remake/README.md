@@ -15,3 +15,5 @@
 咖啡店地下囚禁室的[设施与家具制作源](blender/art_source/cafe_cellar/detention/Detention_Fittings.blend)及[钢板门装配源](blender/art_source/cafe_cellar/steel_service_door.blend)对应 [AVG-Remake 4.0.553](https://github.com/piayboy894/AVG-Remake/commit/45fa7a77a8f2e1b15e8534876625fcbf41d75bc1)。钢板门可单独编辑固定门框、门扇和墨线材质。三组铰链的铆接翼与活动轴套相连，绕轴销在门框凹位内转动。
 
 [4.0.577 暂停终端照明](https://github.com/piayboy894/AVG-Remake/commit/a51fe991a01015d20f50ca9440f68c0545585ab7)收窄玻璃开口，调整主光与补光。源场景的白色发光面用于测量机壳反光，制作脚本分别导出熄屏与白屏的正面照明。
+
+[4.0.578 暂停终端照明](https://github.com/piayboy894/AVG-Remake/commit/4b41cd830f6e07ca739d4face2917645109487e6)增加机柜安装耳、折边壁板和百叶深度。机房光源在同一个 Blender 文件内，制作脚本导出室内 HDR 反射环境和屏光响应。
