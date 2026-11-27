@@ -17,3 +17,5 @@
 [4.0.577 暂停终端照明](https://github.com/piayboy894/AVG-Remake/commit/a51fe991a01015d20f50ca9440f68c0545585ab7)收窄玻璃开口，调整主光与补光。源场景的白色发光面用于测量机壳反光，制作脚本分别导出熄屏与白屏的正面照明。
 
 [4.0.578 暂停终端照明](https://github.com/piayboy894/AVG-Remake/commit/4b41cd830f6e07ca739d4face2917645109487e6)增加机柜安装耳、折边壁板和百叶深度。机房光源在同一个 Blender 文件内，制作脚本导出室内 HDR 反射环境和屏光响应。
+
+[4.0.579 暂停机柜表面与显示层](https://github.com/piayboy894/AVG-Remake/commit/ca013d2597cc0489af2077ff611b5a628d32d488)更新机壳宽折面、中央按键和渐变灯面。制作脚本从三个观察方向采样机柜表面，暂停时由实际视线决定反射。
