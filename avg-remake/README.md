@@ -23,3 +23,5 @@
 [4.0.582 暂停终端机壳与屏幕收边](https://github.com/piayboy894/AVG-Remake/commit/9e1aa0d04b7656dcbd42868c18b06c6854b31267)更新右上、左下的连续机壳折面与内框表面光照。Blender MCP 校准折面并保存制作源。
 
 [4.0.583 暂停台磁盘舱](https://github.com/piayboy894/AVG-Remake/commit/b1e96cde0d11273a2b705f586192417c67afb417)按原机壳左侧盖板轮廓成型的内舱、发光导轨与磁盘。两项悬浮投影位于游戏原生场景。
+
+[4.0.586 暂停机柜磁盘槽光学内腔](https://github.com/piayboy894/AVG-Remake/commit/cce9ef399fbc1d3cd8d7f2578514f69e3feabac3)保留斜面内壁、遮光唇、曲面扩散片和光栅隔片。瞬时出射光在 Godot 原生场景中装配。
