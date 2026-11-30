@@ -22,4 +22,4 @@
 
 [4.0.582 暂停终端机壳与屏幕收边](https://github.com/piayboy894/AVG-Remake/commit/9e1aa0d04b7656dcbd42868c18b06c6854b31267)更新右上、左下的连续机壳折面与内框表面光照。Blender MCP 校准折面并保存制作源。
 
-[4.0.583 暂停台磁盘舱](https://github.com/piayboy894/AVG-Remake/commit/b475862216ad74e4eac577b743e3639804c1cb15)左侧原装侧盖下的托盘、发光导轨与磁盘。两项悬浮投影位于游戏原生场景。
+[4.0.583 暂停台磁盘舱](https://github.com/piayboy894/AVG-Remake/commit/b1e96cde0d11273a2b705f586192417c67afb417)按原机壳左侧盖板轮廓成型的内舱、发光导轨与磁盘。两项悬浮投影位于游戏原生场景。
