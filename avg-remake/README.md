@@ -21,3 +21,5 @@
 [4.0.579 暂停机柜表面与显示层](https://github.com/piayboy894/AVG-Remake/commit/ca013d2597cc0489af2077ff611b5a628d32d488)更新机壳宽折面、中央按键和渐变灯面。制作脚本从三个观察方向采样机柜表面，暂停时由实际视线决定反射。
 
 [4.0.582 暂停终端机壳与屏幕收边](https://github.com/piayboy894/AVG-Remake/commit/9e1aa0d04b7656dcbd42868c18b06c6854b31267)更新右上、左下的连续机壳折面与内框表面光照。Blender MCP 校准折面并保存制作源。
+
+[4.0.583 暂停台磁盘舱](https://github.com/piayboy894/AVG-Remake/commit/b475862216ad74e4eac577b743e3639804c1cb15)左侧原装侧盖下的托盘、发光导轨与磁盘。两项悬浮投影位于游戏原生场景。
