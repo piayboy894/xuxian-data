@@ -29,3 +29,5 @@
 4.0.595 的机柜磁盘键座、活动键帽和灯窗来自 [AVG-Remake 主线提交 c843d8bf](https://github.com/piayboy894/AVG-Remake/commit/c843d8bf9ecad0c0e0e66ff802c7a3765a53849a)。
 
 4.0.596 的舱盖竖键与托盘回折箭头键来自 [AVG-Remake 主线提交 0bac9564](https://github.com/piayboy894/AVG-Remake/commit/0bac956484a2e19133f1effdb847e8d68fce8613)。
+
+4.0.597 的磁盘托盘、双腔壳体与活动防尘门来自 [AVG-Remake 主线提交 561e3c21](https://github.com/piayboy894/AVG-Remake/commit/561e3c21347bbd307ea59419d0069493b80b5de8)。
