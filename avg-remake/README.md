@@ -27,3 +27,5 @@
 [4.0.586 暂停机柜磁盘槽光学内腔](https://github.com/piayboy894/AVG-Remake/commit/cce9ef399fbc1d3cd8d7f2578514f69e3feabac3)保留斜面内壁、遮光唇、曲面扩散片和光栅隔片。瞬时出射光在 Godot 原生场景中装配。
 
 4.0.595 的机柜磁盘键座、活动键帽和灯窗来自 [AVG-Remake 主线提交 c843d8bf](https://github.com/piayboy894/AVG-Remake/commit/c843d8bf9ecad0c0e0e66ff802c7a3765a53849a)。
+
+4.0.596 的舱盖竖键与托盘回折箭头键来自 [AVG-Remake 主线提交 0bac9564](https://github.com/piayboy894/AVG-Remake/commit/0bac956484a2e19133f1effdb847e8d68fce8613)。
