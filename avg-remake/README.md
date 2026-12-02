@@ -31,3 +31,5 @@
 4.0.596 的舱盖竖键与托盘回折箭头键来自 [AVG-Remake 主线提交 0bac9564](https://github.com/piayboy894/AVG-Remake/commit/0bac956484a2e19133f1effdb847e8d68fce8613)。
 
 4.0.597 的磁盘托盘、双腔壳体与活动防尘门来自 [AVG-Remake 主线提交 561e3c21](https://github.com/piayboy894/AVG-Remake/commit/561e3c21347bbd307ea59419d0069493b80b5de8)。
+
+4.0.598 更新磁盘匣导轨、分页键和检修开口。[游戏主线 449904eb](https://github.com/piayboy894/AVG-Remake/commit/449904eb839e8f3cd41e6bfe4d5109b25f8e732e)
