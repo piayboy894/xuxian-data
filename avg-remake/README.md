@@ -37,3 +37,5 @@
 4.0.600 更新磁盘舱后腔内衬与侧导向面。[游戏主线 a7d10a06](https://github.com/piayboy894/AVG-Remake/commit/a7d10a062d62a69253c8464bcdb6715f5afb584c)
 
 4.0.610 机柜设置齿轮的可编辑源包含十二齿转子、紧定螺钉、固定轴座和原始钢面贴图。[游戏主线 e5c9f54a](https://github.com/piayboy894/AVG-Remake/commit/e5c9f54a8583d63dc868595871942139fbdf4ff7)
+
+4.0.611 机柜设置齿轮的可编辑源包含十二枚平顶齿、银色外圈、石墨凹盘与封闭轴帽。[游戏主线 aa74974b](https://github.com/piayboy894/AVG-Remake/commit/aa74974b9cc654eb71ffd38bc4744ff4ffc5f850)
